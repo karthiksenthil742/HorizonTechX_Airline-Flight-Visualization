@@ -85,7 +85,6 @@ HorizonTechX_Airline-Flight-Visualization/
 │   ├──Top 10 Busiest Airports by Total Departures.png
 │   ├──Yearly Flight Activity and Departure Delay Trends.png
 ├── Airline_Performance_Visualization.ipynb
-├── flight_delays_airports.csv
 └── README.md
 ```
 
