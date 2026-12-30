@@ -72,6 +72,18 @@ The dataset contains airport information, geographical coordinates, flight traff
 ```text
 HorizonTechX_Airline-Flight-Visualization/
 │
+├──visualizations/
+│   ├──Average Flight Cancellation Rate by Year.png
+│   ├──Average Flight Delays by Cause.png
+│   ├──Correlation Heatmap of Flight Performance Metrics.png
+│   ├──Departure vs Arrival Delay – Top 10 Airports.png
+│   ├──Distribution of Average Departure Delays.png
+│   ├──Geographical Distribution of Airports.png
+│   ├──Monthly Flight Delay Trends.png
+│   ├──Monthly Flight Traffic Distribution.png
+│   ├──Top 10 Airports by Average Cancellation Rate.png
+│   ├──Top 10 Busiest Airports by Total Departures.png
+│   ├──Yearly Flight Activity and Departure Delay Trends.png
 ├── Airline_Performance_Visualization.ipynb
 └── README.md
 ```
